@@ -1,0 +1,45 @@
+$ swipl -g run -t halt likes_test.pl
+john likes mary: yes
+mary likes sue and tom: yes
+first person mary likes: sue
+mary likes john back: no
+sue likes anyone: no
+
+$ swipl -g run -t halt family_test.pl
+alexandra is a parent of george5: yes
+victoria is a grandparent of george5: yes
+victoria is a grandparent of elizabeth2: no
+grandchild of victoria: george5
+grandparent of elizabeth2: george5
+
+$ swipl -g run -t halt recursion_test.pl
+f(0) = 1
+f(3) = 5
+g(7) = 14
+factorial(0) = 1
+factorial(4) = 24
+factorial(-1) has no answer
+fib(5) = 8
+fib(10) = 89
+
+$ swipl -g run -t halt speaks_test.pl
+bob talks with allen: no
+who talks with allen: mary
+mary talks with bob: yes
+mary talks with herself: no
+
+$ swipl -g run -t halt lists_test.pl
+mango is in the fruit list
+grape is not in the fruit list
+nothing is in an empty list
+append: [english,russian,spanish]
+append: [peanut,butter,and,jelly]
+append to empty list: [eggs]
+
+$ swipl -g run -t halt cut_test.pl
+f(0) = 1
+f(4) = 5
+bsort [5,2,3,1] = [1,2,3,5]
+bsort with a repeat = [1,1,2,3]
+bsort already sorted = [1,2,3]
+
